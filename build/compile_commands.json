@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/inventaris_autogen/include\" -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/include\" -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/inventaris.dir/inventaris_autogen/mocs_compilation.cpp.o -c \"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/inventaris_autogen/mocs_compilation.cpp\"",
+  "file": "/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/inventaris_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/inventaris.dir/inventaris_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/inventaris_autogen/include\" -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/include\" -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/inventaris.dir/src/main.cpp.o -c \"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src/main.cpp\"",
+  "file": "/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src/main.cpp",
+  "output": "CMakeFiles/inventaris.dir/src/main.cpp.o"
+},
+{
+  "directory": "/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/inventaris_autogen/include\" -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/include\" -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/inventaris.dir/src/data.cpp.o -c \"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src/data.cpp\"",
+  "file": "/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src/data.cpp",
+  "output": "CMakeFiles/inventaris.dir/src/data.cpp.o"
+},
+{
+  "directory": "/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/inventaris_autogen/include\" -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/include\" -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/inventaris.dir/src/berkas.cpp.o -c \"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src/berkas.cpp\"",
+  "file": "/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src/berkas.cpp",
+  "output": "CMakeFiles/inventaris.dir/src/berkas.cpp.o"
+},
+{
+  "directory": "/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/inventaris_autogen/include\" -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/include\" -I\"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/inventaris.dir/src/jendelautama.cpp.o -c \"/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src/jendelautama.cpp\"",
+  "file": "/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/src/jendelautama.cpp",
+  "output": "CMakeFiles/inventaris.dir/src/jendelautama.cpp.o"
+}
+]

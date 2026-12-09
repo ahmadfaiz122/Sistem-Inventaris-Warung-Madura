@@ -1,0 +1,5 @@
+/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/CMakeFiles/inventaris.dir
+/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/CMakeFiles/edit_cache.dir
+/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/CMakeFiles/rebuild_cache.dir
+/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/CMakeFiles/inventaris_autogen_timestamp_deps.dir
+/run/media/fpaizs/Local/#MATERI TUGAS DAN PRAKTIKUM/UAS DASPRO/build/CMakeFiles/inventaris_autogen.dir

@@ -1,0 +1,51 @@
+BRG001|Beras Premium 5kg|Sembako|75000|20|5|9|12|2026
+BRG002|Teh Tarik|Minuman|7000|30|8|9|12|2026
+BRG003|Minyak Goreng 1L|Sembako|18000|25|6|9|12|2026
+BRG004|Mie Instan Goreng|Makanan|3500|50|10|9|12|2026
+BRG005|Gula Pasir 1kg|Sembako|16000|18|5|9|12|2026
+BRG006|Kopi Bubuk 200g|Minuman|14500|22|5|9|12|2026
+BRG007|Susu UHT 1L|Minuman|19000|14|4|9|12|2026
+BRG008|Telur Ayam 1kg|Sembako|29000|12|4|9|12|2026
+BRG009|Tepung Terigu 1kg|Sembako|12000|16|4|9|12|2026
+BRG010|Garam Dapur 500g|Sembako|5000|28|8|9|12|2026
+BRG011|Kecap Manis 600ml|Sembako|21000|11|3|9|12|2026
+BRG012|Saus Sambal 340ml|Makanan|13000|15|4|9|12|2026
+BRG013|Sarden Kaleng 155g|Makanan|12500|20|5|9|12|2026
+BRG014|Air Mineral 600ml|Minuman|3500|48|12|9|12|2026
+BRG015|Susu Kental Manis|Minuman|12000|17|5|9|12|2026
+BRG016|Biskuit Cokelat|Makanan|8500|24|6|9|12|2026
+BRG017|Roti Tawar|Makanan|16000|9|3|9|12|2026
+BRG018|Margarin 200g|Sembako|9000|13|4|9|12|2026
+BRG019|Kecap Asin 135ml|Sembako|8000|10|3|9|12|2026
+BRG020|Bawang Merah 500g|Sembako|22000|8|3|9|12|2026
+BRG021|Bawang Putih 500g|Sembako|18000|7|3|9|12|2026
+BRG022|Cabai Merah 250g|Sembako|15000|6|3|9|12|2026
+BRG023|Kentang 1kg|Sembako|17000|12|4|9|12|2026
+BRG024|Sabun Mandi Batang|Kebutuhan|4500|26|8|9|12|2026
+BRG025|Sampo Sachet 12ml|Kebutuhan|1000|60|15|9|12|2026
+BRG026|Pasta Gigi 120g|Kebutuhan|14000|14|4|9|12|2026
+BRG027|Sikat Gigi Dewasa|Kebutuhan|9000|12|4|9|12|2026
+BRG028|Detergen Bubuk 800g|Kebutuhan|18000|16|5|9|12|2026
+BRG029|Pewangi Pakaian 700ml|Kebutuhan|15000|10|3|9|12|2026
+BRG030|Tisu Wajah 250 Lembar|Kebutuhan|12000|19|5|9|12|2026
+BRG031|Popok Bayi M 10pcs|Kebutuhan|22000|8|3|9|12|2026
+BRG032|Pembalut Wanita 8pcs|Kebutuhan|11000|13|4|9|12|2026
+BRG033|Baterai AA 2pcs|Kebutuhan|10000|15|4|9|12|2026
+BRG034|Korek Api Gas|Lainnya|5000|21|6|9|12|2026
+BRG035|Rokok Kretek 12btg|Rokok|22000|18|5|9|12|2026
+BRG036|Permen Mint 50g|Makanan|6000|25|7|9|12|2026
+BRG037|Keripik Singkong 100g|Makanan|8000|17|5|9|12|2026
+BRG038|Kacang Tanah 250g|Makanan|11000|12|4|9|12|2026
+BRG039|Sereal Jagung 170g|Makanan|24000|9|3|9|12|2026
+BRG040|Sirup Cocopandan 460ml|Minuman|18000|11|3|9|12|2026
+BRG041|Minuman Isotonik 500ml|Minuman|7000|20|5|9|12|2026
+BRG042|Teh Celup 25 Kantong|Minuman|11000|16|4|9|12|2026
+BRG043|Kopi Instan 10 Sachet|Minuman|15000|14|4|9|12|2026
+BRG044|Santan Instan 200ml|Sembako|6500|18|5|9|12|2026
+BRG045|Kaldu Ayam 100g|Sembako|7000|22|6|9|12|2026
+BRG046|Saus Tomat 340ml|Makanan|12000|10|3|9|12|2026
+BRG047|Kertas Minyak 10 Lembar|Lainnya|4000|23|6|9|12|2026
+BRG048|Plastik Sampah 10pcs|Lainnya|8000|15|4|9|12|2026
+BRG049|Masker Medis 5pcs|Kebutuhan|5000|30|8|9|12|2026
+BRG050|Minyak Kayu Putih 60ml|Kebutuhan|17000|9|3|9|12|2026
+BRG051|Promag|Obat|2000|100|10|9|12|2026
