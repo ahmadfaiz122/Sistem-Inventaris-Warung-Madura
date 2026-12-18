@@ -11,6 +11,7 @@ using namespace std;
 
 namespace {
 
+// Mengubah teks menjadi bilangan bulat. Nilai keluaran diisi hanya jika konversi berhasil.
 bool ubahTeksMenjadiAngka(const QString &teks, int *angka)
 {
     bool berhasilDiubah = false;
@@ -23,6 +24,7 @@ bool ubahTeksMenjadiAngka(const QString &teks, int *angka)
     return berhasilDiubah;
 }
 
+// Membaca tiga kolom tanggal (hari, bulan, tahun), lalu memastikan tanggalnya benar.
 bool isiTanggal(const QStringList &kolom, int posisiAwal, Tanggal *tanggal)
 {
     bool angkaValid = ubahTeksMenjadiAngka(kolom.at(posisiAwal), &tanggal->hari);
@@ -34,6 +36,7 @@ bool isiTanggal(const QStringList &kolom, int posisiAwal, Tanggal *tanggal)
     return angkaValid && tanggalValid(*tanggal);
 }
 
+// Mengubah satu barang menjadi satu baris teks dengan kolom yang dipisahkan tanda |.
 QString ubahBarangMenjadiBaris(const Barang &barang)
 {
     QStringList kolom;
@@ -50,6 +53,7 @@ QString ubahBarangMenjadiBaris(const Barang &barang)
     return kolom.join(QLatin1Char('|'));
 }
 
+// Mengubah satu transaksi menjadi format baris yang disimpan di transaksi.txt.
 QString ubahTransaksiMenjadiBaris(const Transaksi &transaksi)
 {
     QStringList kolom;
@@ -64,6 +68,7 @@ QString ubahTransaksiMenjadiBaris(const Transaksi &transaksi)
     return kolom.join(QLatin1Char('|'));
 }
 
+// Menulis semua baris ke file. QSaveFile membantu mencegah file lama rusak jika penyimpanan gagal.
 bool tulisBarisKeFile(const QString &path,
                       const QStringList &baris,
                       QString *pesanError)
@@ -94,6 +99,7 @@ bool tulisBarisKeFile(const QString &path,
     return true;
 }
 
+// Membaca barang.txt, memeriksa setiap baris, lalu menyimpan barang yang valid ke hasil.
 void bacaBarang(const QString &path, HasilBaca *hasil)
 {
     QFile file(path);
@@ -179,6 +185,7 @@ void bacaBarang(const QString &path, HasilBaca *hasil)
     }
 }
 
+// Membaca transaksi.txt dan melewati baris yang formatnya salah atau ID-nya berulang.
 void bacaTransaksi(const QString &path, HasilBaca *hasil)
 {
     QFile file(path);
@@ -251,6 +258,7 @@ void bacaTransaksi(const QString &path, HasilBaca *hasil)
     }
 }
 
+// Memastikan folder data tersedia sebelum program menulis file.
 bool siapkanFolderData(const QString &folderData, QString *pesanError)
 {
     if (QDir().mkpath(folderData)) {
@@ -266,6 +274,7 @@ bool siapkanFolderData(const QString &folderData, QString *pesanError)
 
 } // namespace
 
+// Membaca kedua file data dan mengembalikan barang, transaksi, serta daftar peringatan.
 HasilBaca Berkas::baca(const QString &folderData)
 {
     HasilBaca hasil;
@@ -278,6 +287,7 @@ HasilBaca Berkas::baca(const QString &folderData)
     return hasil;
 }
 
+// Menyimpan seluruh daftar barang ke data/barang.txt.
 bool Berkas::simpanBarang(const QString &folderData,
                           const vector<Barang> &barang,
                           QString *pesanError)
@@ -295,6 +305,7 @@ bool Berkas::simpanBarang(const QString &folderData,
     return tulisBarisKeFile(path, baris, pesanError);
 }
 
+// Menyimpan seluruh riwayat transaksi ke data/transaksi.txt.
 bool Berkas::simpanTransaksi(const QString &folderData,
                              const vector<Transaksi> &transaksi,
                              QString *pesanError)
