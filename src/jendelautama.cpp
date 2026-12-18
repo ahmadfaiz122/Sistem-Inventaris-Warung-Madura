@@ -404,12 +404,12 @@ bool JendelaUtama::simpanSemua()
 
 void JendelaUtama::perbaruiTabelBarang()
 {
-    std::    vector<Barang> tampilan = cariBarang(m_barang, m_pencarian->text());
+    vector<Barang> tampilan = cariBarang(m_barang, m_pencarian->text());
     const KriteriaUrut kriteria = static_cast<KriteriaUrut>(m_pengurutan->currentData().toInt());
     urutkanBarang(tampilan, kriteria);
     m_tabelBarang->setRowCount(static_cast<int>(tampilan.size()));
     for (int baris = 0; baris < static_cast<int>(tampilan.size()); ++baris) {
-        const Barang &item = tampilan[static_cast<std::size_t>(baris)];
+        const Barang &item = tampilan[static_cast<size_t>(baris)];
         const QStringList nilai{item.kode, item.nama, item.kategori, rupiah(item.harga),
                                 QString::number(item.stok), QString::number(item.stokMinimum),
                                 formatTanggal(item.tanggalMasuk)};
@@ -430,7 +430,7 @@ void JendelaUtama::perbaruiTabelTransaksi()
 {
     m_tabelTransaksi->setRowCount(static_cast<int>(m_transaksi.size()));
     for (int baris = 0; baris < static_cast<int>(m_transaksi.size()); ++baris) {
-        const Transaksi &item = m_transaksi[static_cast<std::size_t>(baris)];
+        const Transaksi &item = m_transaksi[static_cast<size_t>(baris)];
         const QStringList nilai{item.id, item.kodeBarang, QString::number(item.jumlah),
                                 rupiah(item.totalHarga), formatTanggal(item.tanggal)};
         for (int kolom = 0; kolom < nilai.size(); ++kolom) {
@@ -466,7 +466,7 @@ void JendelaUtama::perbaruiDaftarStokMenipis()
     const vector<Barang> menipis = cariStokMenipis(m_barang);
     m_tabelStokMenipis->setRowCount(static_cast<int>(menipis.size()));
     for (int baris = 0; baris < static_cast<int>(menipis.size()); ++baris) {
-        const Barang &item = menipis[static_cast<std::size_t>(baris)];
+        const Barang &item = menipis[static_cast<size_t>(baris)];
         m_tabelStokMenipis->setItem(baris, 0, new QTableWidgetItem(item.nama));
         m_tabelStokMenipis->setItem(baris, 1, new QTableWidgetItem(QString::number(item.stok)));
         m_tabelStokMenipis->setItem(baris, 2, new QTableWidgetItem(QString::number(item.stokMinimum)));
@@ -502,7 +502,7 @@ void JendelaUtama::mulaiUbah()
                                  QStringLiteral("Pilih satu baris barang yang akan diubah."));
         return;
     }
-    const Barang &item = m_barang[static_cast<std::size_t>(indeks)];
+    const Barang &item = m_barang[static_cast<size_t>(indeks)];
     m_kodeSedangDiedit = item.kode;
     m_kodeInput->setText(item.kode);
     m_namaInput->setText(item.nama);
@@ -526,7 +526,7 @@ void JendelaUtama::hapusPilihan()
                                  QStringLiteral("Pilih satu baris barang yang akan dihapus."));
         return;
     }
-    const Barang item = m_barang[static_cast<std::size_t>(indeks)];
+    const Barang item = m_barang[static_cast<size_t>(indeks)];
     const auto pilihan = QMessageBox::question(
         this, QStringLiteral("Konfirmasi hapus"),
         QStringLiteral("Hapus %1 (%2) dari daftar barang? Riwayat penjualan tetap disimpan.")
@@ -571,7 +571,7 @@ void JendelaUtama::simpanFormBarang()
             return;
         }
         if (indeksKode >= 0
-            && m_barang[static_cast<std::size_t>(indeksKode)].kode.compare(
+            && m_barang[static_cast<size_t>(indeksKode)].kode.compare(
                    m_kodeSedangDiedit, Qt::CaseInsensitive) != 0) {
             QMessageBox::warning(this, QStringLiteral("Kode duplikat"),
                                  QStringLiteral("Kode barang tersebut sudah digunakan."));
@@ -582,7 +582,7 @@ void JendelaUtama::simpanFormBarang()
                                  QStringLiteral("Nama barang tersebut sudah digunakan."));
             return;
         }
-        m_barang[static_cast<std::size_t>(indeksLama)] = item;
+        m_barang[static_cast<size_t>(indeksLama)] = item;
     } else {
         if (indeksKode >= 0) {
             QMessageBox::warning(this, QStringLiteral("Kode duplikat"),
@@ -630,7 +630,7 @@ void JendelaUtama::perbaruiRincianPenjualan()
         m_jumlahJual->setEnabled(false);
         return;
     }
-    const Barang &item = m_barang[static_cast<std::size_t>(indeks)];
+    const Barang &item = m_barang[static_cast<size_t>(indeks)];
     m_jumlahJual->setEnabled(item.stok > 0);
     m_jumlahJual->setMaximum(max(1, item.stok));
     const qint64 total = static_cast<qint64>(item.harga) * m_jumlahJual->value();
@@ -648,7 +648,7 @@ void JendelaUtama::prosesPenjualan()
                              QStringLiteral("Pilih barang yang tersedia untuk dijual."));
         return;
     }
-    Barang &item = m_barang[static_cast<std::size_t>(indeks)];
+    Barang &item = m_barang[static_cast<size_t>(indeks)];
     const int jumlah = m_jumlahJual->value();
     if (jumlah <= 0 || jumlah > item.stok) {
         QMessageBox::warning(this, QStringLiteral("Stok tidak cukup"),
