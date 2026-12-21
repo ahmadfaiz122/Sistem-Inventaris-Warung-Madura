@@ -111,6 +111,8 @@ void urutkanBarang(vector<Barang> &barang, KriteriaUrut kriteria)
     });
 }
 
+// qint64 definisi nama lain untuk tipe data bilangan bulat yang digunakan untuk menghindari overflow saat menghitung total nilai stok.
+
 qint64 hitungTotalNilaiStok(const vector<Barang> &barang)
 {
     qint64 total = 0;
