@@ -94,8 +94,16 @@ vector<Barang> cariBarang(const vector<Barang> &barang, const QString &kataKunci
     return hasil;
 }
 
-void urutkanBarang(vector<Barang> &barang, KriteriaUrut kriteria)
+// Ffungsi untuk mengurutkan barang berdasarkan kriteria tertentu (Nama, Harga, atau Stok).
+
+bool urutkanBarang(vector<Barang> &barang, KriteriaUrut kriteria)
 {
+    if (kriteria != KriteriaUrut::Nama
+        && kriteria != KriteriaUrut::Harga
+        && kriteria != KriteriaUrut::Stok) {
+        return false;
+    }
+
     sort(barang.begin(), barang.end(), [kriteria](const Barang &a, const Barang &b) {
         switch (kriteria) {
         case KriteriaUrut::Harga:
@@ -109,6 +117,8 @@ void urutkanBarang(vector<Barang> &barang, KriteriaUrut kriteria)
         }
         return false;
     });
+
+    return true;
 }
 
 // qint64 definisi nama lain untuk tipe data bilangan bulat yang digunakan untuk menghindari overflow saat menghitung total nilai stok.

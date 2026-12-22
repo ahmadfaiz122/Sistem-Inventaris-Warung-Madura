@@ -42,7 +42,7 @@ int cariDenganKode(const vector<Barang> &barang, const QString &kode);
 bool namaSudahDipakai(const vector<Barang> &barang, const QString &nama,
                       const QString &kecualiKode = {});
 vector<Barang> cariBarang(const vector<Barang> &barang, const QString &kataKunci);
-void urutkanBarang(vector<Barang> &barang, KriteriaUrut kriteria);
+bool urutkanBarang(vector<Barang> &barang, KriteriaUrut kriteria);
 qint64 hitungTotalNilaiStok(const vector<Barang> &barang);
 double hitungRataRataHarga(const vector<Barang> &barang);
 vector<Barang> cariStokMenipis(const vector<Barang> &barang);
